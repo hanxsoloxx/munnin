@@ -1,0 +1,36 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Munnin</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="icon" href="/favicon.png">
+    <style>
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+</style>
+</head>
+<body>
+    <div class="app-container">
+        <form id="todo-form">
+            <label id="todo-label">What's on your mind?</label>
+            <div class="input-wrapper">
+                <input type="text" id="todo-input" 
+                       placeholder="What do wanna do today?">
+                       <div id="error-message" class="error-message"></div>
+                <button type="submit" id="task-btn">Create Task🐦‍⬛</button>
+            </div>
+        </form>
+
+        <ul id="todo-list">
+            <!-- Tasks will appear here -->
+        </ul>
+
+        <div class="empty-state">
+            <div class="raven-icon"></div>
+            <p id="clear-message" class="clear-message">Your mental space is clear!</p>
+        </div>
+    </div>
+    
+    <script src="index.js"></script>
+</body>
+</html>

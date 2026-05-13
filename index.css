@@ -1,0 +1,110 @@
+body {
+    background-image: url('background2.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh; 
+}
+
+.app-container {
+    background: white;
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    min-height: 50vh;
+    margin: 60px auto;
+    max-width: 500px;
+    flex-direction: column;
+    padding: 20px;
+    border-radius: 16px;
+    font-family: 'montserrat', sans-serif;
+    font-weight: 300;
+}
+
+#todo-input {
+    width: 100%;
+    border-radius: 10px;
+    padding: 12px;
+    margin: 10% auto;
+    font-family: 'montserrat', sans-serif;
+    border: 1px solid #ddd;
+    transition: border-color 0.2s;
+    box-sizing: border-box;
+}
+
+#task-btn {
+    background-color: #228B22;
+    color: #F0F2F5;
+    font-family: 'montserrat', sans-serif;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    padding: 12px;
+}
+
+ul {
+    list-style: none;
+    background: #F0F2F5;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    margin: 20px 0 0 0;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    margin-bottom: 8px;
+    background: white;
+    border-radius: 6px;
+}
+
+li button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+    padding: 4px 8px;
+    border-radius: 6px;
+    transition: all 0.2s ease;
+    color: #dc3545;
+}
+
+li button:hover {
+    background-color: #dc3545;
+    color: white;
+}
+
+.error-message {
+    color: #ff4444;
+    font-size: 12px;
+    font-family: 'montserrat', sans-serif;
+    margin-top: -5px;
+    margin-bottom: 5px;
+    padding-left: 5px;
+}
+
+#todo-input.error {
+    border-color: #ff4444;
+}
+
+.clear-message {
+    text-align: center;
+    color: #888;
+    font-family: 'montserrat', sans-serif;
+    margin-top: 20px;
+    padding: 10px;
+}
+
+.clear-message.hide {
+    display: none;
+}
+
+
